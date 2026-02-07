@@ -2,8 +2,8 @@
   "expo": {
     "name": "APTSecurities",
     "slug": "APTSecurities",
-    "version": "1.0.0",
-    "orientation": "portrait",
+    "version": "1.1.0",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "aptsecurities",
     "userInterfaceStyle": "automatic",
@@ -12,6 +12,8 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.aptsecurities",
+      "versionCode": 26,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +45,11 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8482bcac-1579-41ce-bcb8-0f034c539b08"
+      }
     }
   }
 }
